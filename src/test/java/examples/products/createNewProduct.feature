@@ -3,7 +3,7 @@ Feature: Create Product
   Background:
     * url baseUrl
     * path 'products'
-    * header Authorization = "Bearer gorest_z0JhgVjRpw4hc2KRnSYGC0WSBHqRC589NhcYuY4eAZI03WdO8"
+    * header Authorization = "Bearer gorest_L3Ekrjv0jtqBGnpetRrLZNea12kwEbRcCFq9eLTqF5d2vtPhv"
     * header Content-Type = "application/json"
 
     @create_successful_producto
