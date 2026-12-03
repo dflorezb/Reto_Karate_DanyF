@@ -2,7 +2,7 @@ Feature: Search Product
 
   Background:
     * url baseUrl
-    * header Authorization = "Bearer gorest_z0JhgVjRpw4hc2KRnSYGC0WSBHqRC589NhcYuY4eAZI03WdO8"
+    * header Authorization = "Bearer gorest_L3Ekrjv0jtqBGnpetRrLZNea12kwEbRcCFq9eLTqF5d2vtPhv"
     * header Content-Type = "application/json"
 
   Scenario: Search a product
