@@ -1,4 +1,4 @@
-Feature: Search Product
+Feature: Delete Product
 
   Background:
     * url baseUrl

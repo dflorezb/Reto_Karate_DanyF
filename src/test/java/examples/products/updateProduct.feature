@@ -1,4 +1,4 @@
-Feature: Search Product
+Feature: Update Product
 
   Background:
     * url baseUrl
