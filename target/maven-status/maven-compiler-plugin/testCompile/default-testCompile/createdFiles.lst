@@ -1,1 +1,5 @@
+examples\products\UpdateProductRunner.class
+examples\products\CreateNewProductRunner.class
 examples\ExamplesTest.class
+examples\products\DeleteProductRunner.class
+examples\products\SearchProductRunner.class

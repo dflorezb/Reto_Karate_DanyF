@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="examples.ExamplesTest" time="8.148" tests="1" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="examples.ExamplesTest" time="5.865" tests="1" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="21"/>
     <property name="sun.cpu.isalist" value="amd64"/>
@@ -15,7 +15,7 @@
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
     <property name="user.country" value="CO"/>
     <property name="sun.boot.library.path" value="C:\Program Files\Amazon Corretto\jdk21.0.7_6\bin"/>
-    <property name="sun.java.command" value="C:\Users\dflorezb\AppData\Local\Temp\surefire2871439136250859276\surefirebooter-20261204152147903_3.jar C:\Users\dflorezb\AppData\Local\Temp\surefire2871439136250859276 2026-12-04T15-21-47_440-jvmRun1 surefire-20261204152147903_1tmp surefire_0-20261204152147903_2tmp"/>
+    <property name="sun.java.command" value="C:\Users\dflorezb\AppData\Local\Temp\surefire7104742154816934443\surefirebooter-20261210104522990_3.jar C:\Users\dflorezb\AppData\Local\Temp\surefire7104742154816934443 2026-12-10T10-45-22_844-jvmRun1 surefire-20261210104522990_1tmp surefire_0-20261210104522990_2tmp"/>
     <property name="jdk.debug" value="release"/>
     <property name="surefire.test.class.path" value="C:\Users\dflorezb\Retos\myprojectkarate\target\test-classes;C:\Users\dflorezb\Retos\myprojectkarate\target\classes;C:\Users\dflorezb\.m2\repository\io\karatelabs\karate-junit5\1.5.0\karate-junit5-1.5.0.jar;C:\Users\dflorezb\.m2\repository\io\karatelabs\karate-core\1.5.0\karate-core-1.5.0.jar;C:\Users\dflorezb\.m2\repository\org\graalvm\js\js-scriptengine\24.0.0\js-scriptengine-24.0.0.jar;C:\Users\dflorezb\.m2\repository\org\graalvm\polyglot\polyglot\24.0.0\polyglot-24.0.0.jar;C:\Users\dflorezb\.m2\repository\org\graalvm\sdk\collections\24.0.0\collections-24.0.0.jar;C:\Users\dflorezb\.m2\repository\org\graalvm\sdk\nativeimage\24.0.0\nativeimage-24.0.0.jar;C:\Users\dflorezb\.m2\repository\org\graalvm\sdk\word\24.0.0\word-24.0.0.jar;C:\Users\dflorezb\.m2\repository\org\graalvm\js\js-language\24.0.0\js-language-24.0.0.jar;C:\Users\dflorezb\.m2\repository\org\graalvm\regex\regex\24.0.0\regex-24.0.0.jar;C:\Users\dflorezb\.m2\repository\org\graalvm\truffle\truffle-api\24.0.0\truffle-api-24.0.0.jar;C:\Users\dflorezb\.m2\repository\org\graalvm\shadowed\icu4j\24.0.0\icu4j-24.0.0.jar;C:\Users\dflorezb\.m2\repository\org\thymeleaf\thymeleaf\3.1.2.RELEASE\thymeleaf-3.1.2.RELEASE.jar;C:\Users\dflorezb\.m2\repository\ognl\ognl\3.3.4\ognl-3.3.4.jar;C:\Users\dflorezb\.m2\repository\org\javassist\javassist\3.29.0-GA\javassist-3.29.0-GA.jar;C:\Users\dflorezb\.m2\repository\org\attoparser\attoparser\2.0.7.RELEASE\attoparser-2.0.7.RELEASE.jar;C:\Users\dflorezb\.m2\repository\org\unbescape\unbescape\1.1.6.RELEASE\unbescape-1.1.6.RELEASE.jar;C:\Users\dflorezb\.m2\repository\com\linecorp\armeria\armeria\1.29.2\armeria-1.29.2.jar;C:\Users\dflorezb\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.1\jackson-core-2.17.1.jar;C:\Users\dflorezb\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.1\jackson-annotations-2.17.1.jar;C:\Users\dflorezb\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.1\jackson-databind-2.17.1.jar;C:\Users\dflorezb\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.17.1\jackson-datatype-jdk8-2.17.1.jar;C:\Users\dflorezb\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.17.1\jackson-datatype-jsr310-2.17.1.jar;C:\Users\dflorezb\.m2\repository\io\micrometer\micrometer-core\1.13.0\micrometer-core-1.13.0.jar;C:\Users\dflorezb\.m2\repository\io\micrometer\micrometer-commons\1.13.0\micrometer-commons-1.13.0.jar;C:\Users\dflorezb\.m2\repository\io\micrometer\micrometer-observation\1.13.0\micrometer-observation-1.13.0.jar;C:\Users\dflorezb\.m2\repository\org\hdrhistogram\HdrHistogram\2.2.1\HdrHistogram-2.2.1.jar;C:\Users\dflorezb\.m2\repository\org\latencyutils\LatencyUtils\2.0.3\LatencyUtils-2.0.3.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-transport\4.1.110.Final\netty-transport-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-common\4.1.110.Final\netty-common-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-buffer\4.1.110.Final\netty-buffer-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-resolver\4.1.110.Final\netty-resolver-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-codec-haproxy\4.1.110.Final\netty-codec-haproxy-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-codec\4.1.110.Final\netty-codec-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-codec-http2\4.1.110.Final\netty-codec-http2-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-handler\4.1.110.Final\netty-handler-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-codec-http\4.1.110.Final\netty-codec-http-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-resolver-dns\4.1.110.Final\netty-resolver-dns-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-codec-dns\4.1.110.Final\netty-codec-dns-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.110.Final\netty-transport-native-unix-common-4.1.110.Final-linux-x86_64.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.110.Final\netty-transport-native-unix-common-4.1.110.Final-linux-aarch_64.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.110.Final\netty-transport-native-unix-common-4.1.110.Final-osx-x86_64.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.110.Final\netty-transport-native-unix-common-4.1.110.Final-osx-aarch_64.jar;C:\Users\dflorezb\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\dflorezb\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-handler-proxy\4.1.110.Final\netty-handler-proxy-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-codec-socks\4.1.110.Final\netty-codec-socks-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-transport-native-epoll\4.1.110.Final\netty-transport-native-epoll-4.1.110.Final-linux-x86_64.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.110.Final\netty-transport-native-unix-common-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-transport-classes-epoll\4.1.110.Final\netty-transport-classes-epoll-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-transport-native-epoll\4.1.110.Final\netty-transport-native-epoll-4.1.110.Final-linux-aarch_64.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.110.Final\netty-transport-native-kqueue-4.1.110.Final-osx-x86_64.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-transport-classes-kqueue\4.1.110.Final\netty-transport-classes-kqueue-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.110.Final\netty-resolver-dns-native-macos-4.1.110.Final-osx-x86_64.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-resolver-dns-classes-macos\4.1.110.Final\netty-resolver-dns-classes-macos-4.1.110.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-transport-native-kqueue\4.1.110.Final\netty-transport-native-kqueue-4.1.110.Final-osx-aarch_64.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-resolver-dns-native-macos\4.1.110.Final\netty-resolver-dns-native-macos-4.1.110.Final-osx-aarch_64.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.65.Final\netty-tcnative-boringssl-static-2.0.65.Final-linux-x86_64.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-tcnative-classes\2.0.65.Final\netty-tcnative-classes-2.0.65.Final.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.65.Final\netty-tcnative-boringssl-static-2.0.65.Final-linux-aarch_64.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.65.Final\netty-tcnative-boringssl-static-2.0.65.Final-osx-x86_64.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.65.Final\netty-tcnative-boringssl-static-2.0.65.Final-osx-aarch_64.jar;C:\Users\dflorezb\.m2\repository\io\netty\netty-tcnative-boringssl-static\2.0.65.Final\netty-tcnative-boringssl-static-2.0.65.Final-windows-x86_64.jar;C:\Users\dflorezb\.m2\repository\com\aayushatharva\brotli4j\brotli4j\1.16.0\brotli4j-1.16.0.jar;C:\Users\dflorezb\.m2\repository\com\aayushatharva\brotli4j\service\1.16.0\service-1.16.0.jar;C:\Users\dflorezb\.m2\repository\com\aayushatharva\brotli4j\native-windows-x86_64\1.16.0\native-windows-x86_64-1.16.0.jar;C:\Users\dflorezb\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\dflorezb\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\dflorezb\.m2\repository\commons-codec\commons-codec\1.16.1\commons-codec-1.16.1.jar;C:\Users\dflorezb\.m2\repository\ch\qos\logback\logback-classic\1.5.4\logback-classic-1.5.4.jar;C:\Users\dflorezb\.m2\repository\ch\qos\logback\logback-core\1.5.4\logback-core-1.5.4.jar;C:\Users\dflorezb\.m2\repository\org\slf4j\jcl-over-slf4j\2.0.12\jcl-over-slf4j-2.0.12.jar;C:\Users\dflorezb\.m2\repository\org\slf4j\slf4j-api\2.0.12\slf4j-api-2.0.12.jar;C:\Users\dflorezb\.m2\repository\org\antlr\antlr4-runtime\4.13.1\antlr4-runtime-4.13.1.jar;C:\Users\dflorezb\.m2\repository\com\jayway\jsonpath\json-path\2.9.0\json-path-2.9.0.jar;C:\Users\dflorezb\.m2\repository\net\minidev\json-smart\2.5.1\json-smart-2.5.1.jar;C:\Users\dflorezb\.m2\repository\net\minidev\accessors-smart\2.5.1\accessors-smart-2.5.1.jar;C:\Users\dflorezb\.m2\repository\org\ow2\asm\asm\9.6\asm-9.6.jar;C:\Users\dflorezb\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\dflorezb\.m2\repository\de\siegmar\fastcsv\3.1.0\fastcsv-3.1.0.jar;C:\Users\dflorezb\.m2\repository\info\picocli\picocli\4.7.5\picocli-4.7.5.jar;C:\Users\dflorezb\.m2\repository\io\github\classgraph\classgraph\4.8.170\classgraph-4.8.170.jar;C:\Users\dflorezb\.m2\repository\io\github\t12y\resemble\1.1.0\resemble-1.1.0.jar;C:\Users\dflorezb\.m2\repository\io\github\t12y\ssim\1.0.0\ssim-1.0.0.jar;C:\Users\dflorezb\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.2\junit-jupiter-api-5.10.2.jar;C:\Users\dflorezb\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\dflorezb\.m2\repository\org\junit\platform\junit-platform-commons\1.10.2\junit-platform-commons-1.10.2.jar;C:\Users\dflorezb\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\dflorezb\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.2\junit-jupiter-engine-5.10.2.jar;C:\Users\dflorezb\.m2\repository\org\junit\platform\junit-platform-engine\1.10.2\junit-platform-engine-1.10.2.jar;"/>
     <property name="sun.cpu.endian" value="little"/>
@@ -30,7 +30,7 @@
     <property name="line.separator" value="&#10;"/>
     <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="C:\Users\dflorezb\AppData\Local\Temp\surefire2871439136250859276\surefirebooter-20261204152147903_3.jar"/>
+    <property name="surefire.real.class.path" value="C:\Users\dflorezb\AppData\Local\Temp\surefire7104742154816934443\surefirebooter-20261210104522990_3.jar"/>
     <property name="user.script" value=""/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="21.0.7+6-LTS"/>
@@ -59,168 +59,141 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="65.0"/>
   </properties>
-  <testcase name="testParallel" classname="examples.ExamplesTest" time="8.126">
-    <system-out><![CDATA[15:21:49.918 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
-15:21:49.924 [main] INFO  com.intuit.karate.Suite - backed up existing 'target\karate-reports' dir to: target\karate-reports_1796415709921
-15:21:49.929 [main] DEBUG com.intuit.karate.Suite - waiting for 4 features to complete
-15:21:51.436 [pool-2-thread-4] INFO  com.intuit.karate - karate.env system property was: null 
-15:21:51.436 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
-15:21:51.436 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
-15:21:51.436 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
-15:21:51.569 [pool-2-thread-3] INFO  c.intuit.karate.core.FeatureRuntime - classpath:examples/products/createNewProduct.feature - call by tag at line 10: create_successful_producto
-15:21:51.569 [pool-2-thread-4] INFO  c.intuit.karate.core.FeatureRuntime - classpath:examples/products/createNewProduct.feature - call by tag at line 10: create_successful_producto
-15:21:51.569 [pool-2-thread-2] INFO  c.intuit.karate.core.FeatureRuntime - classpath:examples/products/createNewProduct.feature - call by tag at line 10: create_successful_producto
-15:21:52.522 [pool-2-thread-1] DEBUG com.intuit.karate - request:
+  <testcase name="testParallel" classname="examples.ExamplesTest" time="5.841">
+    <system-out><![CDATA[10:45:24.728 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+10:45:24.739 [main] DEBUG com.intuit.karate.Suite - waiting for 4 features to complete
+10:45:25.820 [pool-2-thread-2] INFO  com.intuit.karate - karate.env system property was: null 
+10:45:25.820 [pool-2-thread-1] INFO  com.intuit.karate - karate.env system property was: null 
+10:45:25.820 [pool-2-thread-3] INFO  com.intuit.karate - karate.env system property was: null 
+10:45:25.820 [pool-2-thread-4] INFO  com.intuit.karate - karate.env system property was: null 
+10:45:25.882 [pool-2-thread-3] INFO  c.intuit.karate.core.FeatureRuntime - classpath:examples/products/createNewProduct.feature - call by tag at line 10: create_successful_producto
+10:45:25.882 [pool-2-thread-4] INFO  c.intuit.karate.core.FeatureRuntime - classpath:examples/products/createNewProduct.feature - call by tag at line 10: create_successful_producto
+10:45:25.882 [pool-2-thread-2] INFO  c.intuit.karate.core.FeatureRuntime - classpath:examples/products/createNewProduct.feature - call by tag at line 10: create_successful_producto
+10:45:26.262 [pool-2-thread-2] DEBUG com.intuit.karate - request:
 1 > POST https://gorest.co.in/public/v3/products
-1 > Authorization: Bearer gorest_L3Ekrjv0jtqBGnpetRrLZNea12kwEbRcCFq9eLTqF5d2vtPhv
+1 > Authorization: Bearer gorest_xy28GNq3yb73TI4xZCTxw9n2QP3vL8mYJjcyL24VJli33rZMf
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 166
 1 > Host: gorest.co.in
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.7)
 1 > Accept-Encoding: gzip,deflate
-{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","sku":"EL-5def6716-7fcc-4a9d-8d7f-f13d28d5d990","name":"Wireless earbuds","price_minor":249900,"currency":"INR"}
+{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","sku":"EL-6fd85602-5881-4504-80a4-487c5ef6cbb9","name":"Wireless earbuds","price_minor":249900,"currency":"INR"}
 
-15:21:52.522 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+10:45:26.262 [pool-2-thread-3] DEBUG com.intuit.karate - request:
 1 > POST https://gorest.co.in/public/v3/products
-1 > Authorization: Bearer gorest_L3Ekrjv0jtqBGnpetRrLZNea12kwEbRcCFq9eLTqF5d2vtPhv
+1 > Authorization: Bearer gorest_xy28GNq3yb73TI4xZCTxw9n2QP3vL8mYJjcyL24VJli33rZMf
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 166
 1 > Host: gorest.co.in
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.7)
 1 > Accept-Encoding: gzip,deflate
-{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","sku":"EL-8cfab128-e8df-4070-bbdb-5c938ecb6937","name":"Wireless earbuds","price_minor":249900,"currency":"INR"}
+{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","sku":"EL-dfaea148-4fe5-4038-b033-b0f6fe87a526","name":"Wireless earbuds","price_minor":249900,"currency":"INR"}
 
-15:21:52.522 [pool-2-thread-4] DEBUG com.intuit.karate - request:
+10:45:26.262 [pool-2-thread-4] DEBUG com.intuit.karate - request:
 1 > POST https://gorest.co.in/public/v3/products
-1 > Authorization: Bearer gorest_L3Ekrjv0jtqBGnpetRrLZNea12kwEbRcCFq9eLTqF5d2vtPhv
+1 > Authorization: Bearer gorest_xy28GNq3yb73TI4xZCTxw9n2QP3vL8mYJjcyL24VJli33rZMf
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 166
 1 > Host: gorest.co.in
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.7)
 1 > Accept-Encoding: gzip,deflate
-{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","sku":"EL-1e2e10d1-e7f8-4619-8d4f-f72b4ae0727d","name":"Wireless earbuds","price_minor":249900,"currency":"INR"}
+{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","sku":"EL-fdcd2d05-cb7c-4437-9ec1-6430269fcaf6","name":"Wireless earbuds","price_minor":249900,"currency":"INR"}
 
-15:21:52.522 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+10:45:26.262 [pool-2-thread-1] DEBUG com.intuit.karate - request:
 1 > POST https://gorest.co.in/public/v3/products
-1 > Authorization: Bearer gorest_L3Ekrjv0jtqBGnpetRrLZNea12kwEbRcCFq9eLTqF5d2vtPhv
+1 > Authorization: Bearer gorest_xy28GNq3yb73TI4xZCTxw9n2QP3vL8mYJjcyL24VJli33rZMf
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 166
 1 > Host: gorest.co.in
 1 > Connection: Keep-Alive
 1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.7)
 1 > Accept-Encoding: gzip,deflate
-{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","sku":"EL-daae65c2-839b-46b6-869a-68c2192de6a8","name":"Wireless earbuds","price_minor":249900,"currency":"INR"}
+{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","sku":"EL-f140f039-f8b7-4c95-8ba6-8417aa7364cd","name":"Wireless earbuds","price_minor":249900,"currency":"INR"}
 
-15:21:54.610 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 2078
+10:45:27.787 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 1522
 1 < 201
-1 < Date: Fri, 04 Dec 2026 20:21:53 GMT
+1 < Date: Thu, 10 Dec 2026 15:45:28 GMT
 1 < Content-Type: application/json
 1 < Content-Length: 345
 1 < Connection: keep-alive
 1 < Cache-Control: private, no-cache
 1 < etag: "1"
-1 < location: /public/v3/products/01a242b8-706a-7f1a-a1ce-13dac3c894d3
-1 < ratelimit: "token";r=596;t=1
-1 < ratelimit-policy: "token";q=600;w=60
-1 < vary: Origin
-1 < vary: Authorization
-1 < x-content-type-options: nosniff
-1 < x-request-id: 01a242b8-705b-7bc0-bdb5-a42ff29988ac
-1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-1 < cf-cache-status: DYNAMIC
-1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
-1 < Server-Timing: cfEdge;dur=63,cfOrigin;dur=983
-1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Ll0CZprW7fCQOs2hby2t%2B%2BpxlO83VK9O8uivhjSXdslO4GVfPCTAiG7WDQjb1rKp%2By%2B6R%2B2yAtcDZqrPPok8Qk8TQ7993ssXeO1e%2BdjJcJ34P0wpSLU9BHbHx1U4Ark%3D"}]}
-1 < Server: cloudflare
-1 < CF-RAY: a64d851b3c4f747c-MIA
-1 < alt-svc: h3=":443"; ma=86400
-{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","created_at":"2026-12-04T20:21:53.386238Z","currency":"INR","description":"","id":"01a242b8-706a-7f1a-a1ce-13dac3c894d3","name":"Wireless earbuds","price_minor":249900,"read_only":false,"sku":"EL-daae65c2-839b-46b6-869a-68c2192de6a8","stock":null,"updated_at":"2026-12-04T20:21:53.386238Z"}
-
-
-15:21:54.610 [pool-2-thread-4] DEBUG com.intuit.karate - response time in milliseconds: 2078
-1 < 201
-1 < Date: Fri, 04 Dec 2026 20:21:53 GMT
-1 < Content-Type: application/json
-1 < Content-Length: 345
-1 < Connection: keep-alive
-1 < Cache-Control: private, no-cache
-1 < etag: "1"
-1 < location: /public/v3/products/01a242b8-7044-73f9-ac88-beedb4605cba
-1 < ratelimit: "token";r=598;t=1
-1 < ratelimit-policy: "token";q=600;w=60
-1 < vary: Origin
-1 < vary: Authorization
-1 < x-content-type-options: nosniff
-1 < x-request-id: 01a242b8-7023-7d06-ab7a-a83b8a024365
-1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-1 < cf-cache-status: DYNAMIC
-1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
-1 < Server-Timing: cfEdge;dur=36,cfOrigin;dur=972
-1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=zDhO9vaxuTWWEQqe%2F9Ouk0Hxy7o%2B0aNs5HNBN%2BflZeTHz5KhGGwmo7mYT9oHAK6itsTnpcr4alpYxAHHkPkkM4gttmnlBwV7wHkhPhtvrZU3xm4uVm9oAssQpJUWrBs%3D"}]}
-1 < Server: cloudflare
-1 < CF-RAY: a64d851b2a12215d-ATL
-1 < alt-svc: h3=":443"; ma=86400
-{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","created_at":"2026-12-04T20:21:53.347316Z","currency":"INR","description":"","id":"01a242b8-7044-73f9-ac88-beedb4605cba","name":"Wireless earbuds","price_minor":249900,"read_only":false,"sku":"EL-1e2e10d1-e7f8-4619-8d4f-f72b4ae0727d","stock":null,"updated_at":"2026-12-04T20:21:53.347316Z"}
-
-
-15:21:54.610 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 2078
-1 < 201
-1 < Date: Fri, 04 Dec 2026 20:21:53 GMT
-1 < Content-Type: application/json
-1 < Content-Length: 345
-1 < Connection: keep-alive
-1 < Cache-Control: private, no-cache
-1 < etag: "1"
-1 < location: /public/v3/products/01a242b8-7048-7073-9401-bfeb59a930e4
-1 < ratelimit: "token";r=597;t=1
-1 < ratelimit-policy: "token";q=600;w=60
-1 < vary: Origin
-1 < vary: Authorization
-1 < x-content-type-options: nosniff
-1 < x-request-id: 01a242b8-7029-70ba-93eb-9723f6007799
-1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-1 < cf-cache-status: DYNAMIC
-1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
-1 < Server-Timing: cfEdge;dur=45,cfOrigin;dur=960
-1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=cAFc%2Bs2LPVwovXMd2rxLC%2B6QoNthoQlguq6GtVPX5RyTCAjxsgR39ASt4jh8Sjm2XBrIGCv%2BYTpfN3Cc6JZpdVAoKzt9ipAVBrNt8T3tyY74QzXK3X5HbW96ONb7pE8%3D"}]}
-1 < Server: cloudflare
-1 < CF-RAY: a64d851b3b6ebfca-ATL
-1 < alt-svc: h3=":443"; ma=86400
-{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","created_at":"2026-12-04T20:21:53.351403Z","currency":"INR","description":"","id":"01a242b8-7048-7073-9401-bfeb59a930e4","name":"Wireless earbuds","price_minor":249900,"read_only":false,"sku":"EL-8cfab128-e8df-4070-bbdb-5c938ecb6937","stock":null,"updated_at":"2026-12-04T20:21:53.351403Z"}
-
-
-15:21:54.610 [pool-2-thread-1] DEBUG com.intuit.karate - response time in milliseconds: 2078
-1 < 201
-1 < Date: Fri, 04 Dec 2026 20:21:53 GMT
-1 < Content-Type: application/json
-1 < Content-Length: 345
-1 < Connection: keep-alive
-1 < Cache-Control: private, no-cache
-1 < etag: "1"
-1 < location: /public/v3/products/01a242b8-7044-73fa-b747-c63363c2c958
+1 < location: /public/v3/products/01a260a1-8562-7435-a888-7cfc1779e3f5
 1 < ratelimit: "token";r=599;t=1
 1 < ratelimit-policy: "token";q=600;w=60
 1 < vary: Origin
 1 < vary: Authorization
 1 < x-content-type-options: nosniff
-1 < x-request-id: 01a242b8-7025-7766-a997-6e782faf3e51
+1 < x-request-id: 01a260a1-8549-7609-a8dc-9274243a73b2
 1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
 1 < cf-cache-status: DYNAMIC
 1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
-1 < Server-Timing: cfEdge;dur=52,cfOrigin;dur=970
-1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=6izxaFxYqCMlP28w87OD9B%2BS7QSTm6lINPRo7VXUfq9IaysR2OGRQdrfQOZSMV0JT%2Fez2kPXAiucwA5sldmMVd4pJDd6TMnXmoMXk48SMthrudWYEQpa7BJ38txd5iQ%3D"}]}
+1 < Server-Timing: cfEdge;dur=83,cfOrigin;dur=907
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=C4gknn1j%2BL%2FaKy9TSK4w46GELtJPW5u3ND1NhUV4jehuKQcnQJCEOdzIHP5e1PPXlIXCgOQg3hrJrw%2FTl8SQnrgJfjUqpyFfZby0trf9vL2VUhp16VH8ifp%2Fmgim%2BNs%3D"}]}
 1 < Server: cloudflare
-1 < CF-RAY: a64d851b2e3d28b2-MIA
+1 < CF-RAY: a67d60705ad36118-ATL
 1 < alt-svc: h3=":443"; ma=86400
-{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","created_at":"2026-12-04T20:21:53.347316Z","currency":"INR","description":"","id":"01a242b8-7044-73fa-b747-c63363c2c958","name":"Wireless earbuds","price_minor":249900,"read_only":false,"sku":"EL-5def6716-7fcc-4a9d-8d7f-f13d28d5d990","stock":null,"updated_at":"2026-12-04T20:21:53.347316Z"}
+{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","created_at":"2026-12-10T15:45:27.905489Z","currency":"INR","description":"","id":"01a260a1-8562-7435-a888-7cfc1779e3f5","name":"Wireless earbuds","price_minor":249900,"read_only":false,"sku":"EL-f140f039-f8b7-4c95-8ba6-8417aa7364cd","stock":null,"updated_at":"2026-12-10T15:45:27.905489Z"}
 
 
-15:21:54.724 [pool-2-thread-3] DEBUG com.intuit.karate - request:
-1 > GET https://gorest.co.in/public/v3/products/01a242b8-7048-7073-9401-bfeb59a930e4
-1 > Authorization: Bearer gorest_L3Ekrjv0jtqBGnpetRrLZNea12kwEbRcCFq9eLTqF5d2vtPhv
+10:45:27.789 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1527
+1 < 201
+1 < Date: Thu, 10 Dec 2026 15:45:28 GMT
+1 < Content-Type: application/json
+1 < Content-Length: 345
+1 < Connection: keep-alive
+1 < Cache-Control: private, no-cache
+1 < etag: "1"
+1 < location: /public/v3/products/01a260a1-8575-7ac1-becb-81bfda8f469f
+1 < ratelimit: "token";r=598;t=1
+1 < ratelimit-policy: "token";q=600;w=60
+1 < vary: Origin
+1 < vary: Authorization
+1 < x-content-type-options: nosniff
+1 < x-request-id: 01a260a1-8546-70f3-8f2a-924fb558945f
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < cf-cache-status: DYNAMIC
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=56,cfOrigin;dur=944
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=HLsv3JimMR54rfP653I75Ajuv8RN2HcuhtmQNQk%2Fr5%2Fzvh0QkHAMucINQ8wSHPWoW5BVN14w1wMhLqKdqW7WrbUunawMICMJbaQvNP%2BYO8Gvhh2ENd%2FO5lMTXurwiUs%3D"}]}
+1 < Server: cloudflare
+1 < CF-RAY: a67d60705e458c00-ATL
+1 < alt-svc: h3=":443"; ma=86400
+{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","created_at":"2026-12-10T15:45:27.924889Z","currency":"INR","description":"","id":"01a260a1-8575-7ac1-becb-81bfda8f469f","name":"Wireless earbuds","price_minor":249900,"read_only":false,"sku":"EL-dfaea148-4fe5-4038-b033-b0f6fe87a526","stock":null,"updated_at":"2026-12-10T15:45:27.924889Z"}
+
+
+10:45:27.830 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1567
+1 < 201
+1 < Date: Thu, 10 Dec 2026 15:45:28 GMT
+1 < Content-Type: application/json
+1 < Content-Length: 345
+1 < Connection: keep-alive
+1 < Cache-Control: private, no-cache
+1 < etag: "1"
+1 < location: /public/v3/products/01a260a1-859c-7560-be29-8f3e4c64e8a2
+1 < ratelimit: "token";r=597;t=1
+1 < ratelimit-policy: "token";q=600;w=60
+1 < vary: Origin
+1 < vary: Authorization
+1 < x-content-type-options: nosniff
+1 < x-request-id: 01a260a1-8568-7a16-af80-9c4a2e91298b
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < cf-cache-status: DYNAMIC
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=65,cfOrigin;dur=974
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=3aGWrL3BQ26k0HADFGKjeV1RLSPVMdYH9L%2BdAY8%2FcOI86qklbryi5PUDdlXOuPwHcDhoPPh0RS5u1ht7ScQOIhI1gXURqDaDvrk1jRC7K0i2PAeRnSi0pVdpQVYQxL4%3D"}]}
+1 < Server: cloudflare
+1 < CF-RAY: a67d6070583eab19-ATL
+1 < alt-svc: h3=":443"; ma=86400
+{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","created_at":"2026-12-10T15:45:27.962903Z","currency":"INR","description":"","id":"01a260a1-859c-7560-be29-8f3e4c64e8a2","name":"Wireless earbuds","price_minor":249900,"read_only":false,"sku":"EL-6fd85602-5881-4504-80a4-487c5ef6cbb9","stock":null,"updated_at":"2026-12-10T15:45:27.962903Z"}
+
+
+10:45:27.833 [pool-2-thread-3] DEBUG com.intuit.karate - request:
+1 > GET https://gorest.co.in/public/v3/products/01a260a1-8575-7ac1-becb-81bfda8f469f
+1 > Authorization: Bearer gorest_xy28GNq3yb73TI4xZCTxw9n2QP3vL8mYJjcyL24VJli33rZMf
 1 > Content-Type: application/json
 1 > Host: gorest.co.in
 1 > Connection: Keep-Alive
@@ -228,9 +201,9 @@
 1 > Accept-Encoding: gzip,deflate
 
 
-15:21:54.724 [pool-2-thread-2] DEBUG com.intuit.karate - request:
-1 > DELETE https://gorest.co.in/public/v3/products/01a242b8-706a-7f1a-a1ce-13dac3c894d3
-1 > Authorization: Bearer gorest_L3Ekrjv0jtqBGnpetRrLZNea12kwEbRcCFq9eLTqF5d2vtPhv
+10:45:27.837 [pool-2-thread-2] DEBUG com.intuit.karate - request:
+1 > DELETE https://gorest.co.in/public/v3/products/01a260a1-859c-7560-be29-8f3e4c64e8a2
+1 > Authorization: Bearer gorest_xy28GNq3yb73TI4xZCTxw9n2QP3vL8mYJjcyL24VJli33rZMf
 1 > Content-Type: application/json
 1 > Host: gorest.co.in
 1 > Connection: Keep-Alive
@@ -238,9 +211,35 @@
 1 > Accept-Encoding: gzip,deflate
 
 
-15:21:54.726 [pool-2-thread-4] DEBUG com.intuit.karate - request:
-1 > PATCH https://gorest.co.in/public/v3/products/01a242b8-7044-73f9-ac88-beedb4605cba
-1 > Authorization: Bearer gorest_L3Ekrjv0jtqBGnpetRrLZNea12kwEbRcCFq9eLTqF5d2vtPhv
+10:45:27.844 [pool-2-thread-4] DEBUG com.intuit.karate - response time in milliseconds: 1580
+1 < 201
+1 < Date: Thu, 10 Dec 2026 15:45:28 GMT
+1 < Content-Type: application/json
+1 < Content-Length: 345
+1 < Connection: keep-alive
+1 < Cache-Control: private, no-cache
+1 < etag: "1"
+1 < location: /public/v3/products/01a260a1-85aa-74d1-b273-0f43aed49047
+1 < ratelimit: "token";r=596;t=1
+1 < ratelimit-policy: "token";q=600;w=60
+1 < vary: Origin
+1 < vary: Authorization
+1 < x-content-type-options: nosniff
+1 < x-request-id: 01a260a1-8595-7c90-b72f-7996b391eecb
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < cf-cache-status: DYNAMIC
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=134,cfOrigin;dur=912
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=L0qXU1ZhFJr%2FaZty4n3o%2F9%2BlYhEK4R2ACq2GQCxhUEeypLqcoIPFJEORosnTtSCyolmrzbSV4Mbq2y4qXbrv2%2FhdDqufmNDi5B0sHbANeSB6wZXEG9ClMX2pz36Jsj8%3D"}]}
+1 < Server: cloudflare
+1 < CF-RAY: a67d60705b8ec025-ATL
+1 < alt-svc: h3=":443"; ma=86400
+{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","created_at":"2026-12-10T15:45:27.977666Z","currency":"INR","description":"","id":"01a260a1-85aa-74d1-b273-0f43aed49047","name":"Wireless earbuds","price_minor":249900,"read_only":false,"sku":"EL-fdcd2d05-cb7c-4437-9ec1-6430269fcaf6","stock":null,"updated_at":"2026-12-10T15:45:27.977666Z"}
+
+
+10:45:27.857 [pool-2-thread-4] DEBUG com.intuit.karate - request:
+1 > PATCH https://gorest.co.in/public/v3/products/01a260a1-85aa-74d1-b273-0f43aed49047
+1 > Authorization: Bearer gorest_xy28GNq3yb73TI4xZCTxw9n2QP3vL8mYJjcyL24VJli33rZMf
 1 > Content-Type: application/json; charset=UTF-8
 1 > Content-Length: 54
 1 > Host: gorest.co.in
@@ -249,105 +248,105 @@
 1 > Accept-Encoding: gzip,deflate
 {"category_id":"019b77b6-6200-7bfb-a0c4-a9168a750ef8"}
 
-15:21:55.455 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 728
-1 < 204
-1 < Date: Fri, 04 Dec 2026 20:21:54 GMT
-1 < Connection: keep-alive
-1 < Cache-Control: private, no-cache
-1 < ratelimit: "token";r=599;t=1
-1 < ratelimit-policy: "token";q=600;w=60
-1 < vary: Origin
-1 < vary: Authorization
-1 < x-content-type-options: nosniff
-1 < x-request-id: 01a242b8-73e2-7a0b-b35e-91ce13d0080b
-1 < cf-cache-status: DYNAMIC
-1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
-1 < Server-Timing: cfEdge;dur=58,cfOrigin;dur=330
-1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=uI6tS3l1Tz7Wqx9UneAB%2FM7IboXlSRJO%2BY2xTTnIA3n96G3XD0kdP13fbgJ9oqftxTen16XX%2BD7KBvTFCaM8ejT8PWwVX592aOvluICZReeCSZB%2BHyrmreiVhFUOmAs%3D"}]}
-1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-1 < Server: cloudflare
-1 < CF-RAY: a64d8524bdc128fc-ATL
-1 < alt-svc: h3=":443"; ma=86400
-
-
-15:21:55.989 [pool-2-thread-4] DEBUG com.intuit.karate - response time in milliseconds: 1262
+10:45:28.503 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 668
 1 < 200
-1 < Date: Fri, 04 Dec 2026 20:21:54 GMT
+1 < Date: Thu, 10 Dec 2026 15:45:28 GMT
 1 < Content-Type: application/json
 1 < Transfer-Encoding: chunked
 1 < Connection: keep-alive
 1 < Cache-Control: private, no-cache
-1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=NHnd04jeXbdpwaU%2Fvk90uExPHQzHjK7taw8kiQ5FtqpmjgIT7MXVVQqDPB%2F6hqjxMsipIkVz3upMoKLJQNm%2BZMaLFb7D9C8JubqN%2BYiXN7sEBXIVCB3TyNrO56%2Fvsyc%3D"}]}
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Rfs5Fp1DA4kyEm%2BpSwk3rZGQfzL2l7cnDlbfjAouxQHOXIj8P7gFrxoydgtQyoAkb4LPQ8yAs46SGaBqtczef3dSuivbNPQtJWVKOwqizx4IQBd30TH4ZQ0TKPlpwog%3D"}]}
 1 < ratelimit: "token";r=599;t=1
 1 < ratelimit-policy: "token";q=600;w=60
 1 < vary: Origin
 1 < vary: Authorization
 1 < x-content-type-options: nosniff
-1 < x-request-id: 01a242b8-75e5-7b9e-bc32-010a9bd5c16d
+1 < x-request-id: 01a260a1-8828-702b-a09b-085b0c2cf40c
 1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
 1 < cf-cache-status: DYNAMIC
 1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
-1 < Server-Timing: cfEdge;dur=33,cfOrigin;dur=875
-1 < etag: W/"2"
+1 < Server-Timing: cfEdge;dur=72,cfOrigin;dur=348
+1 < etag: W/"1"
 1 < Server: cloudflare
-1 < CF-RAY: a64d8524cc9844df-ATL
+1 < CF-RAY: a67d60786ed909ce-ATL
 1 < alt-svc: h3=":443"; ma=86400
-{"category_id":"019b77b6-6200-7bfb-a0c4-a9168a750ef8","created_at":"2026-12-04T20:21:53.347316Z","currency":"INR","description":"","id":"01a242b8-7044-73f9-ac88-beedb4605cba","name":"Wireless earbuds","price_minor":249900,"read_only":false,"sku":"EL-1e2e10d1-e7f8-4619-8d4f-f72b4ae0727d","stock":null,"updated_at":"2026-12-04T20:21:54.814283Z"}
+{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","created_at":"2026-12-10T15:45:27.924889Z","currency":"INR","description":"","id":"01a260a1-8575-7ac1-becb-81bfda8f469f","name":"Wireless earbuds","price_minor":249900,"read_only":false,"sku":"EL-dfaea148-4fe5-4038-b033-b0f6fe87a526","stock":null,"updated_at":"2026-12-10T15:45:27.924889Z"}
 
 
 ---------------------------------------------------------
 feature: classpath:examples/products/createNewProduct.feature
-scenarios:  1 | passed:  1 | failed:  0 | time: 3,1695
+scenarios:  1 | passed:  1 | failed:  0 | time: 1,9659
 ---------------------------------------------------------
 
-15:21:56.009 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 4 (3 remaining) classpath:examples/products/createNewProduct.feature
-15:21:56.060 [pool-2-thread-3] DEBUG com.intuit.karate - response time in milliseconds: 1335
+10:45:28.521 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 4 (3 remaining) classpath:examples/products/createNewProduct.feature
+10:45:28.577 [pool-2-thread-4] DEBUG com.intuit.karate - response time in milliseconds: 718
 1 < 200
-1 < Date: Fri, 04 Dec 2026 20:21:55 GMT
+1 < Date: Thu, 10 Dec 2026 15:45:28 GMT
 1 < Content-Type: application/json
 1 < Transfer-Encoding: chunked
 1 < Connection: keep-alive
 1 < Cache-Control: private, no-cache
-1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JVZJKGQrdTsrnexjqI9s%2B3TIpfOhamPOXShVOMGEqWSjgspUilH%2FRCcO5Ydvyu%2BYJyodoldkTdWUePb0dRGolDj0GdpNrFADtanCbsBHIpUNdMXH1sjcIq20Wowg02o%3D"}]}
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=HI2J4RuN5daHKIdAsiVfPXaSdWkZBbdm4Pyyf4eb%2FV%2Fg8kAbnKt5u%2FFsZVDKyv%2B4bxmzMApNHJjlH5UynZ%2Brm4FFRFj20BcaTD2tLi2hk5UzANE6tHKU23WxSqTsuy0%3D"}]}
 1 < ratelimit: "token";r=598;t=1
 1 < ratelimit-policy: "token";q=600;w=60
 1 < vary: Origin
 1 < vary: Authorization
 1 < x-content-type-options: nosniff
-1 < x-request-id: 01a242b8-7621-7790-8a80-8a3c810352f0
+1 < x-request-id: 01a260a1-8856-72bd-abb2-b4895b49b296
 1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
 1 < cf-cache-status: DYNAMIC
 1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
-1 < Server-Timing: cfEdge;dur=67,cfOrigin;dur=898
-1 < etag: W/"1"
+1 < Server-Timing: cfEdge;dur=88,cfOrigin;dur=366
+1 < etag: W/"2"
 1 < Server: cloudflare
-1 < CF-RAY: a64d8524ca936da6-ATL
+1 < CF-RAY: a67d6078ac951fb7-ATL
 1 < alt-svc: h3=":443"; ma=86400
-{"category_id":"019b7711-9680-7f6c-be55-ea4c29662220","created_at":"2026-12-04T20:21:53.351403Z","currency":"INR","description":"","id":"01a242b8-7048-7073-9401-bfeb59a930e4","name":"Wireless earbuds","price_minor":249900,"read_only":false,"sku":"EL-8cfab128-e8df-4070-bbdb-5c938ecb6937","stock":null,"updated_at":"2026-12-04T20:21:53.351403Z"}
+{"category_id":"019b77b6-6200-7bfb-a0c4-a9168a750ef8","created_at":"2026-12-10T15:45:27.977666Z","currency":"INR","description":"","id":"01a260a1-85aa-74d1-b273-0f43aed49047","name":"Wireless earbuds","price_minor":249900,"read_only":false,"sku":"EL-fdcd2d05-cb7c-4437-9ec1-6430269fcaf6","stock":null,"updated_at":"2026-12-10T15:45:28.714116Z"}
+
+
+10:45:29.023 [pool-2-thread-2] DEBUG com.intuit.karate - response time in milliseconds: 1185
+1 < 204
+1 < Date: Thu, 10 Dec 2026 15:45:29 GMT
+1 < Connection: keep-alive
+1 < Cache-Control: private, no-cache
+1 < ratelimit: "token";r=599;t=1
+1 < ratelimit-policy: "token";q=600;w=60
+1 < vary: Origin
+1 < vary: Authorization
+1 < x-content-type-options: nosniff
+1 < x-request-id: 01a260a1-8a46-79ab-a45a-ea8d8d8b3a33
+1 < cf-cache-status: DYNAMIC
+1 < Server-Timing: cfCacheStatus;desc="DYNAMIC"
+1 < Server-Timing: cfEdge;dur=23,cfOrigin;dur=917
+1 < Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ZqZT6m2szVgvwLKQJ4erYTiyPUwuiUxQd0W9cfxlj%2FYwmlRnHG8O2jKsEWdHEgzPbcNjLWy9r4aM8j7owon8c9bbXBceFyl6woloIEyCrL9hwmlJXRhLFjztIN7rUpo%3D"}]}
+1 < Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+1 < Server: cloudflare
+1 < CF-RAY: a67d60787e9474ee-ATL
+1 < alt-svc: h3=":443"; ma=86400
 
 
 ---------------------------------------------------------
 feature: classpath:examples/products/deleteProduct.feature
-scenarios:  1 | passed:  1 | failed:  0 | time: 3,9249
+scenarios:  1 | passed:  1 | failed:  0 | time: 3,1644
 ---------------------------------------------------------
 
-15:21:56.288 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 4 (2 remaining) classpath:examples/products/deleteProduct.feature
+10:45:29.177 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 4 (2 remaining) classpath:examples/products/deleteProduct.feature
 ---------------------------------------------------------
 feature: classpath:examples/products/searchProduct.feature
-scenarios:  1 | passed:  1 | failed:  0 | time: 4,5296
+scenarios:  1 | passed:  1 | failed:  0 | time: 2,6463
 ---------------------------------------------------------
 
-15:21:56.428 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 3 of 4 (1 remaining) classpath:examples/products/searchProduct.feature
+10:45:29.288 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 3 of 4 (1 remaining) classpath:examples/products/searchProduct.feature
 ---------------------------------------------------------
 feature: classpath:examples/products/updateProduct.feature
-scenarios:  1 | passed:  1 | failed:  0 | time: 4,4603
+scenarios:  1 | passed:  1 | failed:  0 | time: 2,7215
 ---------------------------------------------------------
 
-15:21:56.557 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 4 of 4 (0 remaining) classpath:examples/products/updateProduct.feature
+10:45:29.352 [pool-3-thread-1] INFO  com.intuit.karate.Suite - <<pass>> feature 4 of 4 (0 remaining) classpath:examples/products/updateProduct.feature
 Karate version: 1.5.0
 ======================================================
-elapsed:   7,54 | threads:    5 | thread time: 16,08 
-features:     4 | skipped:    0 | efficiency: 0,43
+elapsed:   5,35 | threads:    5 | thread time: 10,50 
+features:     4 | skipped:    0 | efficiency: 0,39
 scenarios:    4 | passed:     4 | failed: 0
 ======================================================
 
