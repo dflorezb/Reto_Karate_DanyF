@@ -8,7 +8,7 @@ function fn() {
     env: env,
     myVarName: 'someValue',
     baseUrl: 'https://gorest.co.in/public/v3/',
-    token: 'gorest_xy28GNq3yb73TI4xZCTxw9n2QP3vL8mYJjcyL24VJli33rZMf'
+    token: 'gorest_1vbQ9VNnmxoLoRQZTAD1lQPrHeHb0PcKFwk7GV3efHc286o6i'
   }
   if (env == 'dev') {
     // customize
